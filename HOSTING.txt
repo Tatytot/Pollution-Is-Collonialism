@@ -1,0 +1,32 @@
+Everything you upload lives under this folder:
+
+  brock-eng4p51-site/
+
+HOSTING PACKAGE (upload the whole folder, or zip it and unpack at the web root)
+
+  index.html              Home
+  worksheets.html         Chapter worksheets + links
+  community.html          Community board (localStorage in each browser)
+  credits.html            Credits
+  styles.css              Shared styles
+  script.js               Community page logic
+  worksheets/             PDF worksheets (required for Ch1 and Ch2 links)
+    chapter1-worksheet.pdf
+    chapter2-worksheet.pdf
+
+  copy-worksheets-into-project.bat   Run once from your PC to copy PDFs from Downloads
+  README.md                          Local run + deploy notes
+
+BEFORE YOU UPLOAD TO A HOST
+  1. Double-click copy-worksheets-into-project.bat OR manually copy your PDFs into worksheets\
+     using the exact names: chapter1-worksheet.pdf and chapter2-worksheet.pdf
+  2. Confirm both PDFs open when you double-click them in File Explorer
+  3. Zip the entire brock-eng4p51-site folder (or connect the folder to Netlify / GitHub Pages / etc.)
+
+RELATIVE LINKS
+  All asset paths are relative (e.g. worksheets/chapter1-worksheet.pdf), so the site works at
+  the domain root or in a subfolder, depending on host settings.
+
+GIT DEPLOY (Netlify, GitHub Pages, Cloudflare Pages)
+  Commit every file above, including PDFs under worksheets/. If PDFs are missing from the repo,
+  the live site will 404 those links.

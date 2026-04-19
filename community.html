@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Community | Pollution Is Colonialism</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Community Board</h1>
+      <p class="subtitle">Share worksheet ideas and ask discussion questions</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="worksheets.html">Worksheets</a>
+        <a href="community.html" aria-current="page">Community</a>
+        <a href="credits.html">Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Post a Question or Worksheet Idea</h2>
+      <p>
+        Each post can have <strong>replies</strong>: others can respond in text, and optionally attach their own worksheet PDF.
+        Data saves in this browser only until you add a backend for shared hosting.
+      </p>
+      <form id="post-form" class="stack">
+        <label for="identity">Post as</label>
+        <select id="identity" name="identity">
+          <option value="named">Use my name</option>
+          <option value="anonymous">Anonymous</option>
+        </select>
+
+        <div id="name-field">
+          <label for="author">Name</label>
+          <input id="author" name="author" maxlength="40" placeholder="Your name">
+        </div>
+
+        <label for="chapter">Chapter / Section</label>
+        <input id="chapter" name="chapter" required maxlength="60" placeholder="Example: Chapter 2">
+
+        <label for="reason">Why did you do this worksheet?</label>
+        <select id="reason" name="reason" required>
+          <option value="" disabled selected>Select a reason</option>
+          <option value="For a class">For a class</option>
+          <option value="Personal interest">Personal interest</option>
+          <option value="On a whim">On a whim</option>
+          <option value="Other">Other (specify below)</option>
+        </select>
+
+        <div id="reason-other-field" class="hidden">
+          <label for="reason-other">Please specify</label>
+          <input id="reason-other" name="reason-other" maxlength="100" placeholder="Your reason...">
+        </div>
+
+        <label for="content">Your Experience / Discussion</label>
+        <textarea id="content" name="content" required maxlength="1000" placeholder="Share your experience with the worksheet, a question, or a prompt idea..."></textarea>
+
+        <label for="pdf-upload">Attach Worksheet (PDF)</label>
+        <input id="pdf-upload" name="pdf-upload" type="file" accept="application/pdf">
+
+        <button type="submit" class="button">Post to Board</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Recent Posts</h2>
+      <div id="post-list" class="stack"></div>
+      <button id="clear-posts" class="button button-danger" type="button">Clear Local Posts</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Local board mode active. Data stays on this browser unless you add a backend.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

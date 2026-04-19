@@ -1,0 +1,7 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Optional: if you add Node tooling later
+node_modules/
